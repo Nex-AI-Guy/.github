@@ -23,6 +23,7 @@ We build production-ready OpenClaw skills that solve real business problems. All
 | [nex-onboarding](https://github.com/Nex-AI-Guy/nex-onboarding) | Client onboarding checklist (20-step template) |
 | [nex-gdpr](https://github.com/Nex-AI-Guy/nex-gdpr) | GDPR Articles 15-21 compliance handler |
 | [nex-skillmon](https://github.com/Nex-AI-Guy/nex-skillmon) | Skill health and cost monitor for OpenClaw |
+| [nex-decision-journal](https://github.com/Nex-AI-Guy/nex-decision-journal) | Decision journal with reasoning tracker, outcome review, and bias detection |
 
 ## Links
 
